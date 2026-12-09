@@ -25,8 +25,8 @@ jobs:
           git config user.name "penjaga-zoo-kit-upload"
           git config user.email "upload@local"
           git add -A
-          git reset -q .github/workflows/render-penjaga-zoo.yml 2>/dev/null || true
-          git checkout -- .github/workflows/render-penjaga-zoo.yml 2>/dev/null || true
+          git reset -q -- .github/workflows/ 2>/dev/null || true
+          git checkout -- .github/workflows/ 2>/dev/null || true
           git status --short | head -100
           git commit -m "Penjaga Zoo KIT v1 (25_penjaga_zoo)" || echo "nothing to commit"
           git push
